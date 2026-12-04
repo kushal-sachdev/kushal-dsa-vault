@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0169-majority-element) |
 | [0875-koko-eating-bananas](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0875-koko-eating-bananas) |
 ## Binary Search
 |  |
@@ -15,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0012-integer-to-roman](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0012-integer-to-roman) |
+| [0169-majority-element](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0169-majority-element) |
 ## Math
 |  |
 | ------- |
@@ -23,4 +25,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0012-integer-to-roman](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0012-integer-to-roman) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0169-majority-element) |
+## Sorting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0169-majority-element) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
