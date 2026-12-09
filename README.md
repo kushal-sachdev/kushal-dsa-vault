@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0169-majority-element) |
+| [0191-number-of-1-bits](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0191-number-of-1-bits) |
 ## Sorting
 |  |
 | ------- |
@@ -74,4 +75,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0020-valid-parentheses) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0191-number-of-1-bits](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0191-number-of-1-bits) |
 <!---LeetCode Topics End-->
