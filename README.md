@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0027-remove-element) |
 | [0169-majority-element](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0169-majority-element) |
 | [0875-koko-eating-bananas](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0875-koko-eating-bananas) |
+| [2114-maximum-number-of-words-found-in-sentences](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2974-minimum-number-game](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/2974-minimum-number-game) |
 ## Binary Search
 |  |
@@ -34,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0013-roman-to-integer) |
 | [0020-valid-parentheses](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0020-valid-parentheses) |
+| [2114-maximum-number-of-words-found-in-sentences](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 ## Divide and Conquer
 |  |
 | ------- |
