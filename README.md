@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0013-roman-to-integer) |
 | [0169-majority-element](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0169-majority-element) |
+| [0387-first-unique-character-in-a-string](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0387-first-unique-character-in-a-string) |
 ## Math
 |  |
 | ------- |
@@ -35,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0013-roman-to-integer) |
 | [0020-valid-parentheses](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0020-valid-parentheses) |
+| [0387-first-unique-character-in-a-string](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0387-first-unique-character-in-a-string) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 ## Divide and Conquer
 |  |
@@ -51,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0169-majority-element) |
+| [0387-first-unique-character-in-a-string](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0387-first-unique-character-in-a-string) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -95,4 +98,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2974-minimum-number-game](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/2974-minimum-number-game) |
+## Queue
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0387-first-unique-character-in-a-string) |
 <!---LeetCode Topics End-->
