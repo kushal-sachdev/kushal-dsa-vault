@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0169-majority-element](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0169-majority-element) |
+| [0287-find-the-duplicate-number](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0287-find-the-duplicate-number) |
 | [0875-koko-eating-bananas](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0875-koko-eating-bananas) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/2114-maximum-number-of-words-found-in-sentences) |
@@ -22,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0074-search-a-2d-matrix) |
+| [0287-find-the-duplicate-number](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0287-find-the-duplicate-number) |
 | [0875-koko-eating-bananas](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0875-koko-eating-bananas) |
 ## Hash Table
 |  |
@@ -79,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0027-remove-element) |
 | [0075-sort-colors](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
+| [0287-find-the-duplicate-number](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0287-find-the-duplicate-number) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/2108-find-first-palindromic-string-in-the-array) |
 ## Greedy
 |  |
@@ -105,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0191-number-of-1-bits](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0191-number-of-1-bits) |
+| [0287-find-the-duplicate-number](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0287-find-the-duplicate-number) |
 | [0338-counting-bits](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0338-counting-bits) |
 ## Dynamic Programming
 |  |
@@ -135,4 +139,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0075-sort-colors) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0287-find-the-duplicate-number) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0287-find-the-duplicate-number) |
 <!---LeetCode Topics End-->
