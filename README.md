@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0059-spiral-matrix-ii) |
+| [0063-unique-paths-ii](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0063-unique-paths-ii) |
 | [0074-search-a-2d-matrix](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
@@ -124,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0063-unique-paths-ii](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0063-unique-paths-ii) |
 | [0338-counting-bits](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0338-counting-bits) |
 ## Heap (Priority Queue)
 |  |
@@ -139,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0059-spiral-matrix-ii) |
+| [0063-unique-paths-ii](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0063-unique-paths-ii) |
 | [0074-search-a-2d-matrix](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0074-search-a-2d-matrix) |
 ## Backtracking
 |  |
