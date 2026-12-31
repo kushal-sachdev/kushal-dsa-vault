@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0169-majority-element](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0169-majority-element) |
+| [0268-missing-number](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0287-find-the-duplicate-number) |
 | [0875-koko-eating-bananas](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0875-koko-eating-bananas) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/2108-find-first-palindromic-string-in-the-array) |
@@ -30,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0033-search-in-rotated-sorted-array) |
 | [0069-sqrtx](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0069-sqrtx) |
 | [0074-search-a-2d-matrix](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0074-search-a-2d-matrix) |
+| [0268-missing-number](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0287-find-the-duplicate-number) |
 | [0875-koko-eating-bananas](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0875-koko-eating-bananas) |
 ## Hash Table
@@ -39,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0013-roman-to-integer) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0169-majority-element](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0169-majority-element) |
+| [0268-missing-number](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0268-missing-number) |
 | [0387-first-unique-character-in-a-string](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0387-first-unique-character-in-a-string) |
 ## Math
 |  |
@@ -48,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0048-rotate-image) |
 | [0069-sqrtx](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0069-sqrtx) |
 | [0258-add-digits](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0258-add-digits) |
+| [0268-missing-number](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0268-missing-number) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/2520-count-the-digits-that-divide-a-number) |
 ## String
 |  |
@@ -73,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0016-3sum-closest) |
 | [0075-sort-colors](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0169-majority-element) |
+| [0268-missing-number](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0268-missing-number) |
 | [2974-minimum-number-game](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/2974-minimum-number-game) |
 ## Counting
 |  |
@@ -122,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0190-reverse-bits](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0191-number-of-1-bits) |
+| [0268-missing-number](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0287-find-the-duplicate-number) |
 | [0338-counting-bits](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0338-counting-bits) |
 ## Dynamic Programming
