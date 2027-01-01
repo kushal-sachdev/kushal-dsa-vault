@@ -134,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0287-find-the-duplicate-number](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0287-find-the-duplicate-number) |
 | [0338-counting-bits](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0338-counting-bits) |
 | [0389-find-the-difference](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0389-find-the-difference) |
+| [0401-binary-watch](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0401-binary-watch) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -159,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0401-binary-watch](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0401-binary-watch) |
 ## Quicksort
 |  |
 | ------- |
