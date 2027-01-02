@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0069-sqrtx) |
 | [0258-add-digits](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0268-missing-number) |
+| [0405-convert-a-number-to-hexadecimal](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/2520-count-the-digits-that-divide-a-number) |
 ## String
 |  |
@@ -64,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0020-valid-parentheses) |
 | [0387-first-unique-character-in-a-string](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0389-find-the-difference) |
+| [0405-convert-a-number-to-hexadecimal](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 ## Divide and Conquer
@@ -135,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0338-counting-bits](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0338-counting-bits) |
 | [0389-find-the-difference](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0389-find-the-difference) |
 | [0401-binary-watch](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0401-binary-watch) |
+| [0405-convert-a-number-to-hexadecimal](https://github.com/kushal-sachdev/kushal-dsa-vault/tree/master/0405-convert-a-number-to-hexadecimal) |
 ## Dynamic Programming
 |  |
 | ------- |
